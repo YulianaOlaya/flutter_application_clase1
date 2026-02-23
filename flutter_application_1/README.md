@@ -1,16 +1,5 @@
 # flutter_application_1
 
-A new Flutter project.
+Este proyecto fue creado utilizando la plantilla Application de Flutter, la cual genera automáticamente una aplicación base de ejemplo con un contador interactivo.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+El objetivo fue compilar el proyecto, generar el archivo APK en modo release, instalarlo en un dispositivo móvil y verificar su correcto funcionamiento.
